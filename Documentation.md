@@ -359,25 +359,6 @@ Logging all incoming requests
 Debugging API behavior
 Monitoring backend activity in development
 
-## Background Jobs & Caching
-
-redis
-
-In-memory data store used for caching and queues.
-
-Used for:
-
-Storing temporary data (sessions, OTPs)
-Supporting job queues (with BullMQ)
-Improving performance of frequent operations
-bullmq
-
-Redis-based job queue system.
-
-Used for:
-
-Scheduled savings deductions (daily/weekly auto-save)
-Processing background tasks
 Retry failed transactions
 Sending delayed notifications
 

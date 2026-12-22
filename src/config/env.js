@@ -36,8 +36,6 @@ const envSchema = z.object({
   SMTP_USER: z.string().min(1, 'SMTP_USER is required'),
   SMTP_PASSWORD: z.string().min(1, 'SMTP_PASSWORD is required'),
   SMTP_FROM: z.string().optional(),
-
-  REDIS_URL: z.string().optional(),
 });
 
 const parsed = envSchema.safeParse(process.env);
